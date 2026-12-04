@@ -5,7 +5,8 @@ Hey! I'm Krisha Patel, a B.Tech Computer Science student at Karnavati University
 
 ### ✨ Explore My Portfolio
 
-[🌐 Visit My Live Portfolio](https://discreet-routine-621449.framer.app/)
+[🌐 Visit My Live Portfolio]
+(https://krisha-patel.framer.website/)
 
 ### 💻 Skills
 - C | C++ | Python
